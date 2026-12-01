@@ -1,70 +1,155 @@
-# Getting Started with Create React App
+# ReactForge Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive project showcase dashboard built with React and Vite. This is Day 2 of the ReactForge learning series, focusing on component-based architecture and modern React development practices.
 
-## Available Scripts
+## 🌟 Features
 
-In the project directory, you can run:
+- **Component-Based Architecture**: Modular, reusable React components
+- **Responsive Design**: Fully responsive grid layout that adapts to all screen sizes
+- **Interactive UI**: Smooth hover effects and transitions on project cards
+- **Modern Styling**: Clean dark theme with purple accents
+- **Fast Development**: Powered by Vite for lightning-fast HMR
+- **Comprehensive Testing**: Full test coverage with Vitest and React Testing Library
+- **CI/CD Pipeline**: Automated testing, linting, security scans, and deployment
 
-### `npm start`
+## 🚀 Live Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Visit the live application: [https://code-gamerr.github.io/ReactForge-Day2/](https://code-gamerr.github.io/ReactForge-Day2/)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+- **Framework**: React 19
+- **Build Tool**: Vite 6
+- **Testing**: Vitest + React Testing Library
+- **Linting**: ESLint 9
+- **Deployment**: GitHub Pages
+- **CI/CD**: GitHub Actions
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📦 Installation
 
-### `npm run build`
+1. Clone the repository:
+```bash
+git clone https://github.com/code-gamerr/ReactForge-Day2.git
+cd ReactForge-Day2
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Install dependencies:
+```bash
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🏃 Running Locally
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Development Server
+```bash
+npm run dev
+```
+Opens the app at [http://localhost:5173](http://localhost:5173)
 
-### `npm run eject`
+### Build for Production
+```bash
+npm run build
+```
+Creates an optimized production build in the `dist` folder
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Preview Production Build
+```bash
+npm run preview
+```
+Serves the production build locally for testing
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🧪 Testing
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Run Tests
+```bash
+npm test
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Watch Mode
+```bash
+npm run test:watch
+```
 
-## Learn More
+### Test UI
+```bash
+npm run test:ui
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Run Linter
+```bash
+npm run lint
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📁 Project Structure
 
-### Code Splitting
+```
+ReactForge-Day2/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx           # Header component
+│   │   ├── Navbar.test.jsx      # Navbar tests
+│   │   ├── ProjectCard.jsx      # Project card component
+│   │   └── ProjectCard.test.jsx # ProjectCard tests
+│   ├── test/
+│   │   └── setup.js             # Test configuration
+│   ├── App.jsx                  # Main App component
+│   ├── App.test.jsx             # App tests
+│   ├── index.css                # Global styles
+│   └── index.jsx                # App entry point
+├── public/                      # Static assets
+├── .github/workflows/           # CI/CD pipelines
+├── index.html                   # HTML template
+├── vite.config.js               # Vite configuration
+├── eslint.config.js             # ESLint configuration
+└── package.json                 # Dependencies and scripts
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎨 Components
 
-### Analyzing the Bundle Size
+### Navbar
+The header component displaying the dashboard title and subtitle. Features:
+- Responsive typography using CSS clamp
+- Subtle shadow for depth
+- Clean, centered layout
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### ProjectCard
+Reusable card component for displaying project information. Features:
+- Hover animations with smooth transitions
+- Responsive text sizing
+- Flexible layout that adapts to content
+- Purple gradient shadow effect
 
-### Making a Progressive Web App
+### App
+Main application component that:
+- Manages project data
+- Implements responsive grid layout
+- Coordinates component composition
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🔒 Security
 
-### Advanced Configuration
+This project includes automated security scanning:
+- **npm audit**: Checks for vulnerable dependencies
+- **Gitleaks**: Scans for accidentally committed secrets
+- **Semgrep**: Static code analysis for security issues
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🤝 Contributing
 
-### Deployment
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📝 License
 
-### `npm run build` fails to minify
+This project is part of the ReactForge learning series and is available for educational purposes.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 👤 Author
+
+**Arnav Singh** ([@code-gamerr](https://github.com/code-gamerr))
+
+## 🙏 Acknowledgments
+
+- ReactForge learning series
+- React and Vite communities
+- All contributors and supporters
